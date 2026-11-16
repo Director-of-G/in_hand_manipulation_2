@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="A tactile-informed bi-level framework for robust model-based in-hand manipulation, with real-world demonstrations of environment-constrained and prehensile manipulation.">
+  <meta name="author" content="Yongpeng Jiang, Mingrui Yu, Yi Ren, Xiang Li">
+  <meta name="citation_title" content="A Tactile-Informed Bi-Level Framework with Complementary Motion-Contact Planning and Tracking for Robust Model-Based In-Hand Manipulation">
+  <meta name="citation_author" content="Yongpeng Jiang">
+  <meta name="citation_author" content="Mingrui Yu">
+  <meta name="citation_author" content="Yi Ren">
+  <meta name="citation_author" content="Xiang Li">
+  <title>Tactile-Informed Bi-Level In-Hand Manipulation</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <meta name="color-scheme" content="light dark">
+  <script src="assets/theme.js"></script>
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/experiments.js" defer></script>
+  <script src="assets/simulation.js" defer></script>
+  <script src="assets/main.js" defer></script>
+  <script src="assets/teaser.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="wordmark" href="#top"><span class="brand-mark" aria-hidden="true">✳</span> In-Hand Manipulation</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to dark mode" hidden>Dark Mode</button>
+      <div class="nav-links">
+        <a href="#abstract">Abstract</a>
+        <a href="#framework">Method</a>
+        <a href="#experiments">Experiments</a>
+        <a href="documents/ijrr_revised_manuscript.pdf" target="_blank" rel="noopener">Paper <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero container" id="top" aria-labelledby="project-title">
+      <h1 id="project-title">A Tactile-Informed Bi-Level Framework<br class="wide-break"> with Complementary Motion-Contact<br class="wide-break"> Planning and Tracking for Robust<br class="wide-break"> <span>Model-Based In-Hand Manipulation</span></h1>
+      <p class="authors">Yongpeng Jiang<sup>1</sup><span class="author-separator">,</span> Mingrui Yu<sup>1</sup><span class="author-separator">,</span> Yi Ren<sup>2</sup><span class="author-separator">,</span> Xiang Li<sup>1</sup></p>
+      <div class="affiliations">
+        <p><sup>1</sup> Department of Automation, Tsinghua University</p>
+        <p><sup>2</sup> Advanced Manufacturing Lab, Huawei Technologies</p>
+      </div>
+      <div class="hero-links">
+        <button class="pill pill-light" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6l2 2 2-2h6v14h-6l-2 2-2-2H4zM12 7v14"/></svg> Paper</button>
+        <a class="pill pill-dark" href="documents/ijrr_revised_manuscript.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v5h4M10 12h5m-5 4h5"/></svg> arXiv</a>
+        <a class="pill pill-light" href="#experiments"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg> Full Video</a>
+        <a class="pill pill-light" href="https://github.com/Director-of-G/in_hand_manipulation_2" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-12-2 14"/></svg> Code</a>
+      </div>
+    </section>
+
+    <section class="teaser-section container" id="teaser" aria-label="Real-world manipulation video previews" aria-roledescription="carousel">
+      <div class="teaser-carousel">
+        <button class="teaser-arrow teaser-prev" type="button" aria-label="Previous teaser video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button>
+        <div class="teaser-viewport" tabindex="0" aria-label="Video previews. Use the left and right arrow keys to browse.">
+          <div class="teaser-track">
+            <figure class="teaser-card"><div class="teaser-frame"><video src="https://media.thu-irml.com/ijrr26_inhand_jyp/teaser_real_video/open_door.mp4" poster="assets/teaser-posters/open_door.jpg" width="630" height="392" controls muted loop playsinline preload="auto" aria-label="Open Door"></video></div><figcaption>Open Door</figcaption></figure>
+            <figure class="teaser-card"><div class="teaser-frame"><video src="https://media.thu-irml.com/ijrr26_inhand_jyp/teaser_real_video/slide_board.mp4" poster="assets/teaser-posters/slide_board.jpg" width="630" height="392" controls muted loop playsinline preload="auto" aria-label="Slide Board"></video></div><figcaption>Slide Board</figcaption></figure>
+            <figure class="teaser-card"><div class="teaser-frame"><video src="https://media.thu-irml.com/ijrr26_inhand_jyp/teaser_real_video/rotate_card.mp4" poster="assets/teaser-posters/rotate_card.jpg" width="630" height="392" controls muted loop playsinline preload="auto" aria-label="Rotate Card"></video></div><figcaption>Rotate Card</figcaption></figure>
+            <figure class="teaser-card"><div class="teaser-frame"><video src="https://media.thu-irml.com/ijrr26_inhand_jyp/teaser_real_video/open_box.mp4" poster="assets/teaser-posters/open_box.jpg" width="630" height="392" controls muted loop playsinline preload="auto" aria-label="Open Box"></video></div><figcaption>Open Box</figcaption></figure>
+            <figure class="teaser-card"><div class="teaser-frame"><video src="https://media.thu-irml.com/ijrr26_inhand_jyp/teaser_real_video/rotate_valve.mp4" poster="assets/teaser-posters/rotate_valve.jpg" width="960" height="540" controls muted loop playsinline preload="auto" aria-label="Rotate Valve"></video></div><figcaption>Rotate Valve</figcaption></figure>
+            <figure class="teaser-card"><div class="teaser-frame"><video src="https://media.thu-irml.com/ijrr26_inhand_jyp/teaser_real_video/rotate_cube_cylinder.mp4" poster="assets/teaser-posters/rotate_cube_cylinder.jpg" width="840" height="480" controls muted loop playsinline preload="auto" aria-label="Cube and Cylinder Rotation"></video></div><figcaption>Cube and Cylinder Rotation</figcaption></figure>
+          </div>
+        </div>
+        <button class="teaser-arrow teaser-next" type="button" aria-label="Next teaser video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button>
+      </div>
+      <div class="teaser-navigation">
+        <div class="teaser-dots" role="group" aria-label="Choose a teaser video"></div>
+        <div class="teaser-playback" role="group" aria-label="Teaser playback controls">
+          <button class="teaser-toggle" type="button" aria-label="Pause teaser videos and automatic scrolling" title="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+          <button class="teaser-replay" type="button" aria-label="Replay all teaser videos together" title="Replay all"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2 7M4 4v7h7"/></svg></button>
+        </div>
+      </div>
+      <p class="visually-hidden teaser-announcement" role="status" aria-live="polite"></p>
+      <p class="teaser-load-status" role="status"></p>
+    </section>
+
+    <div class="container">
+      <figure class="teaser-image">
+        <a href="assets/teaser-image.png" target="_blank" rel="noopener" aria-label="View Figure 1 at full resolution">
+          <img src="assets/teaser-image.png" width="1880" height="1128" alt="Tactile-informed bi-level framework combining real-time motion-contact planning and tactile-reactive local correction, with real-world manipulation examples under external disturbances, perception noise, and modeling uncertainty." loading="lazy">
+        </a>
+        <figcaption>Figure 1. A tactile-informed bi-level framework for robust model-based in-hand manipulation under external disturbances, perception noise, and modeling uncertainties.</figcaption>
+      </figure>
+    </div>
+
+    <section class="abstract-section section" id="abstract" aria-labelledby="abstract-title">
+      <div class="text-container">
+        <h2 id="abstract-title">Abstract</h2>
+        <p>Robotic dexterous in-hand manipulation, where multiple fingers dynamically make and break contact, represents a step toward human-like dexterity in robotic applications. Learning-based methods achieve strong task performance with increasing generalization to unseen objects. A complementary advantage of model-based methods, central to this work, is <strong>online adaptation</strong> to new task specifications without policy retraining, given suitable system models. However, due to the complexity of physical contacts and limited sensing modalities, existing model-based methods still struggle with modeling errors, even when using advanced contact models or optimization schemes, which limit their real-world applications. To advance the effectiveness and robustness of model-based contact-rich in-hand manipulation, this paper proposes a novel <strong>bi-level framework with tactile incorporation</strong> to mitigate these limitations. Specifically, at the high level, reference finger motions and contacts are jointly generated via contact-implicit model predictive control. The high-level module enables <strong>online reactive planning and disturbance recovery</strong>. At the low level, these references are concurrently tracked through a hand force-motion model and tactile feedback. The low-level module compensates for modeling errors and enhances manipulation robustness. The complementarity between the two levels is manifested in two dimensions: 1) subsystem decomposition, with a slow optimization-based planning layer and a fast tactile-reactive control layer; and 2) functional decomposition, combining <strong>task-level optimality with contact-level stability</strong>. Extensive experiments demonstrate that our approach outperforms existing model-based methods in accuracy and robustness, while supporting online replanning during execution. Our method successfully completes a diverse set of challenging tasks in real-world environments, even under appreciable external disturbances and modeling uncertainties.</p>
+      </div>
+    </section>
+
+    <section class="section framework-section" id="framework" aria-labelledby="framework-title">
+      <div class="container">
+        <h2 id="framework-title">Method</h2>
+        <p class="section-intro">A <strong>model-based, bi-level framework</strong> couples online motion-contact planning with tactile-reactive tracking across manipulation tasks. Its complementary models reconcile contact-implicit optimization with tactile feedback, combining task-level optimality and contact-level stability. Shared motion-contact references, warm-starting, trajectory shifting, and adaptive weighting coordinate the two levels.</p>
+        <div class="method-figures" id="method-figures">
+          <div data-method-figure="framework" data-title="Bi-Level Framework">
+            <figure class="framework-figure">
+              <a href="assets/framework.png" target="_blank" rel="noopener" aria-label="View Figure 2 at full resolution">
+                <img src="assets/framework.png" width="1241" height="718" alt="Bi-level framework: user-specified object motion and models feed a high-level contact-implicit MPC planner. Shared motion-contact references guide a low-level tactile-reactive tracking controller, enabling simulation and real-world in-hand manipulation." loading="lazy">
+              </a>
+              <figcaption>Figure 2. Contact-implicit MPC plans finger motions and contacts online; tactile-reactive force-motion control tracks the shared references and compensates for modeling errors.</figcaption>
+            </figure>
+          </div>
+          <div data-method-figure="coordination" data-title="Inter-Level Coordination">
+            <figure class="framework-figure coordination-figure">
+              <a href="assets/inter-level-coordination.png" target="_blank" rel="noopener" aria-label="View Figure 3 at full resolution">
+                <img src="assets/inter-level-coordination.png" width="976" height="872" alt="Inter-level coordination: planned finger-gaiting motions can miss contact because of modeling errors. Tactile-informed motion correction adjusts the commanded fingertip trajectory to establish the planned contacts." loading="lazy">
+              </a>
+              <figcaption>Figure 3. Tactile-informed motion correction adjusts fingertip trajectories to realize planned contacts and mitigate the mismatch between nominal and real contact dynamics.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="simulation-section" id="simulation" aria-labelledby="simulation-title">
+      <div class="section-heading-band"><div class="container"><h2 id="simulation-title">Simulation Benchmark</h2></div></div>
+      <div class="container simulation-content">
+        <div id="simulation-benchmarks" class="benchmark-browser"></div>
+      </div>
+    </section>
+
+    <section class="experiments-group" id="experiments" aria-labelledby="experiments-title">
+      <div class="section-heading-band"><div class="container"><h2 id="experiments-title">Real-World Experiments</h2></div></div>
+    <section class="section experiment-section" id="environment" aria-labelledby="environment-title">
+      <div class="container">
+        <h3 class="experiment-title" id="environment-title">Environment-Constrained Manipulation</h3>
+        <p class="section-intro">Manipulating objects whose motion is constrained by the environment.<br class="wide-break"> Online replanning and tactile feedback handle disturbances and modeling uncertainties.</p>
+        <div id="environment-experiments" class="experiment-browser"></div>
+      </div>
+    </section>
+
+    <section class="section experiment-section prehensile-section" id="prehensile" aria-labelledby="prehensile-title">
+      <div class="container">
+        <h3 class="experiment-title" id="prehensile-title">Prehensile In-Hand Manipulation</h3>
+        <p class="section-intro">Coordinating object motion and contact forces within the hand.<br class="wide-break"> From precise in-grasp movement to continuous rotation with finger gaiting.</p>
+        <div id="prehensile-experiments" class="experiment-browser"></div>
+      </div>
+    </section>
+    </section>
+
+    <noscript><p class="noscript-message">Enable JavaScript to browse the experiments and use the video controls. The <a href="documents/ijrr_revised_manuscript.pdf">paper</a> is also available as a PDF.</p></noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content"><span>Tactile-Informed In-Hand Manipulation</span><span>Page design inspired by <a href="https://jc-bao.github.io/spider-project/" target="_blank" rel="noopener">SPIDER <span aria-hidden="true">↗</span></a></span><a href="#top">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,7 @@
+*
+!.build/
+!.build/runtime.tar.gz
+!.build/source/
+!.build/source/**
+!Dockerfile
+!entrypoint.sh

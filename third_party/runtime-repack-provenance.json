@@ -1,0 +1,9 @@
+{
+  "original_sha256": "2809047abbd67089d8997927ba64c7422836e2ad5af7220c3e269e57e035119a",
+  "removed": [
+    "opt/drake/lib/libmosek64.so.10.0"
+  ],
+  "filename": "inhand-runtime-ubuntu20.04-py38-x86_64-r2.tar.gz",
+  "sha256": "20ab98cda39546572ec8651117fee5665f778f29d6f4496ed4c337697b29c72a",
+  "scope": "Original runtime entries preserved except listed library; notices appended."
+}

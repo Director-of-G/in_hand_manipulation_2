@@ -1,0 +1,3 @@
+# This project requires ABI-compatible precompiled dependencies, not a pip-only
+# installation. Use ./scripts/setup.sh (scripts/README.md) or docker/README.md.
+# The runtime archive and scripts/runtime.json are the dependency lock.

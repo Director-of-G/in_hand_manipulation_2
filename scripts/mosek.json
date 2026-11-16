@@ -1,0 +1,8 @@
+{
+  "version": "10.0.46",
+  "url": "https://download.mosek.com/stable/10.0.46/mosektoolslinux64x86.tar.bz2",
+  "archive_sha256": "a6862954137493b74f55c0f2745b7f1672e602cfe9cd8974a95feaf9993f06bf",
+  "library_member": "mosek/10.0/tools/platform/linux64x86/bin/libmosek64.so.10.0",
+  "library_sha256": "00073f01254155320d13101f4c3f6415bdce9bdaa93f4f69f0fca306d3e13add",
+  "license_member": "mosek/10.0/mosek-eula.pdf"
+}

@@ -1,0 +1,104 @@
+{
+  "drake_revision": "da969f5c8f97e661c6ca9450d0cff0b52a240619",
+  "components": [
+    {
+      "repository": "coin-or/Ipopt",
+      "commit": "releases/3.14.12",
+      "sha256": "6b06cd6280d5ca52fc97ca95adaaddd43529e6e8637c274e21ee1072c3b4577f",
+      "component": "ipopt_internal_fromsource",
+      "url": "https://github.com/coin-or/Ipopt/archive/releases/3.14.12.tar.gz",
+      "filename": "ipopt_internal_fromsource-3.14.12.tar.gz"
+    },
+    {
+      "repository": "coin-or/Clp",
+      "commit": "releases/1.17.8",
+      "sha256": "f9931b5ba44f0daf445c6b48fc2c250dc12e667e59ace8ea7b025f158fe31556",
+      "component": "clp_internal",
+      "url": "https://github.com/coin-or/Clp/archive/releases/1.17.8.tar.gz",
+      "filename": "clp_internal-1.17.8.tar.gz"
+    },
+    {
+      "repository": "coin-or/CoinUtils",
+      "commit": "releases/2.11.9",
+      "sha256": "15d572ace4cd3b7c8ce117081b65a2bd5b5a4ebaba54fadc99c7a244160f88b8",
+      "component": "coinutils_internal",
+      "url": "https://github.com/coin-or/CoinUtils/archive/releases/2.11.9.tar.gz",
+      "filename": "coinutils_internal-2.11.9.tar.gz"
+    },
+    {
+      "repository": "coin-or/Csdp",
+      "commit": "releases/6.2.0",
+      "sha256": "3d341974af1f8ed70e1a37cc896e7ae4a513375875e5b46db8e8f38b7680b32f",
+      "component": "csdp_internal",
+      "url": "https://github.com/coin-or/Csdp/archive/releases/6.2.0.tar.gz",
+      "filename": "csdp_internal-6.2.0.tar.gz"
+    }
+  ],
+  "build_recipes": [
+    {
+      "filename": "drake-build-recipes/clp_internal/BUILD.bazel",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/clp_internal/BUILD.bazel",
+      "sha256": "faf3723616b6105dbf4064a21b529f02d0e39018f9cf7a2d7e542b56eb7b6477"
+    },
+    {
+      "filename": "drake-build-recipes/clp_internal/package.BUILD.bazel",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/clp_internal/package.BUILD.bazel",
+      "sha256": "efec972734bab1a6ed3ac77e9bc2dc689c9150265cba90fed275e21e1e89368f"
+    },
+    {
+      "filename": "drake-build-recipes/clp_internal/repository.bzl",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/clp_internal/repository.bzl",
+      "sha256": "618086305823d9aa5155a3388120f94dca908b5fa75a913762b588960c999029"
+    },
+    {
+      "filename": "drake-build-recipes/coinutils_internal/BUILD.bazel",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/coinutils_internal/BUILD.bazel",
+      "sha256": "9a78ed1fe3080deefa4bbb523d5dc7315032d690ee105b8f9ce02976b68d01d8"
+    },
+    {
+      "filename": "drake-build-recipes/coinutils_internal/defs.bzl",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/coinutils_internal/defs.bzl",
+      "sha256": "21f60ba96d7cd728f9aaac145d7a77c7e5fbda39681fc4551131fe80ab532b80"
+    },
+    {
+      "filename": "drake-build-recipes/coinutils_internal/package.BUILD.bazel",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/coinutils_internal/package.BUILD.bazel",
+      "sha256": "e1b57280c13ac84c701b8085e6cb1f79a122574c18736605812afaf0802720b5"
+    },
+    {
+      "filename": "drake-build-recipes/coinutils_internal/repository.bzl",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/coinutils_internal/repository.bzl",
+      "sha256": "09851977728f81e9420cdbb6e54938b4b41f0983ea76578e1eabc74369558521"
+    },
+    {
+      "filename": "drake-build-recipes/csdp_internal/BUILD.bazel",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/csdp_internal/BUILD.bazel",
+      "sha256": "253bfc839a45c78fb6bd1847f536f498691b934dc0b8c95066a116e485a91b13"
+    },
+    {
+      "filename": "drake-build-recipes/csdp_internal/package.BUILD.bazel",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/csdp_internal/package.BUILD.bazel",
+      "sha256": "43b2023c266c8154085f4e105ae604bf2687bfdcee7bfba58f91176f47e84fc5"
+    },
+    {
+      "filename": "drake-build-recipes/csdp_internal/repository.bzl",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/csdp_internal/repository.bzl",
+      "sha256": "4c37466ae97cb5a153e6a335965ccbb8faad2c13f848259cd1fc33f5f2d977fd"
+    },
+    {
+      "filename": "drake-build-recipes/ipopt_internal_fromsource/BUILD.bazel",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/ipopt_internal_fromsource/BUILD.bazel",
+      "sha256": "f7d5929e800868c13e52698edb5e760403b12f4d671f3a364f698c576d1b0c69"
+    },
+    {
+      "filename": "drake-build-recipes/ipopt_internal_fromsource/package.BUILD.bazel",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/ipopt_internal_fromsource/package.BUILD.bazel",
+      "sha256": "5af73b267c5f3113ed8738525c65824883479108fad93d451e73debc1b5daf02"
+    },
+    {
+      "filename": "drake-build-recipes/ipopt_internal_fromsource/repository.bzl",
+      "url": "https://raw.githubusercontent.com/RobotLocomotion/drake/da969f5c8f97e661c6ca9450d0cff0b52a240619/tools/workspace/ipopt_internal_fromsource/repository.bzl",
+      "sha256": "4a1be8073fa76e0bebd4939fe79017cbf76a64301175e516727cbd81e731304e"
+    }
+  ]
+}

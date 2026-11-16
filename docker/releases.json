@@ -1,0 +1,14 @@
+{
+  "v0.1.0": {
+    "image": "ghcr.io/director-of-g/inhand:v0.1.0",
+    "digest": "sha256:59d63f0065f75da2c8ba7b93bdcfcd9b927518081266f9ec0aa8fd0a9fdccd29",
+    "image_id": "sha256:aae04f929c21588fea73d1e301e0e58ec23fb7450d28d0d5440bf29ec5a95de2",
+    "source_commit": "98597bc045eef4f08753818958f6a93daae0c2a3",
+    "runtime_release": "https://github.com/Director-of-G/in_hand_manipulation_2/releases/tag/runtime-r2",
+    "runtime_sha256": "20ab98cda39546572ec8651117fee5665f778f29d6f4496ed4c337697b29c72a",
+    "base_image": "osrf/ros@sha256:bfb0effabc17db413c112b4aa368a11918fd84aa9470e830b044d7ce72e84f19",
+    "platform": "linux/amd64",
+    "anonymous_pull_verified": true,
+    "validation_scope": "Three high-level examples, default ROS + MuJoCo simulation, MeshCat and restart; not the 100-target paper evaluation"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "upstream_repository": "https://github.com/leap-hand/LEAP_Hand_Sim",
+  "compared_revision": "150bc3d4b61fd6619193ba5a8ef209f3609ced89",
+  "scope": "Exact blob matches only. Other models include project conversions/modifications; original import revision is unknown.",
+  "matches": [
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/meshes/mcp_joint.stl",
+      "upstream_path": "assets/leap_hand/mcp_joint.stl",
+      "git_blob_sha1": "c5ff5f553230e9c667775a61f6018cdb68d7871b"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/meshes/thumb_dip.stl",
+      "upstream_path": "assets/leap_hand/thumb_dip.stl",
+      "git_blob_sha1": "9abae54668d48576e589b635387a54758c1eb49b"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/meshes/palm_lower.stl",
+      "upstream_path": "assets/leap_hand/palm_lower.stl",
+      "git_blob_sha1": "1f92c6d87d9bbfd0c88411d85c518793b7459bed"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/meshes/pip.stl",
+      "upstream_path": "assets/leap_hand/pip.stl",
+      "git_blob_sha1": "dcfecd6b9b33c15e2e5f3c98ac6791523440dcd1"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/meshes/dip.stl",
+      "upstream_path": "assets/leap_hand/dip.stl",
+      "git_blob_sha1": "e2944a9d8b3a343ed0b660866c85c7a7bb0e06dd"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/meshes/thumb_pip.stl",
+      "upstream_path": "assets/leap_hand/thumb_pip.stl",
+      "git_blob_sha1": "fee67668f9e2c139973a95336b209854e04b0ead"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_xml/mcp_joint.stl",
+      "upstream_path": "assets/leap_hand/mcp_joint.stl",
+      "git_blob_sha1": "c5ff5f553230e9c667775a61f6018cdb68d7871b"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_xml/thumb_dip.stl",
+      "upstream_path": "assets/leap_hand/thumb_dip.stl",
+      "git_blob_sha1": "9abae54668d48576e589b635387a54758c1eb49b"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_xml/palm_lower.stl",
+      "upstream_path": "assets/leap_hand/palm_lower.stl",
+      "git_blob_sha1": "1f92c6d87d9bbfd0c88411d85c518793b7459bed"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_xml/pip.stl",
+      "upstream_path": "assets/leap_hand/pip.stl",
+      "git_blob_sha1": "dcfecd6b9b33c15e2e5f3c98ac6791523440dcd1"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_xml/dip.stl",
+      "upstream_path": "assets/leap_hand/dip.stl",
+      "git_blob_sha1": "e2944a9d8b3a343ed0b660866c85c7a7bb0e06dd"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_xml/thumb_pip.stl",
+      "upstream_path": "assets/leap_hand/thumb_pip.stl",
+      "git_blob_sha1": "fee67668f9e2c139973a95336b209854e04b0ead"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_issac/mcp_joint.stl",
+      "upstream_path": "assets/leap_hand/mcp_joint.stl",
+      "git_blob_sha1": "c5ff5f553230e9c667775a61f6018cdb68d7871b"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_issac/thumb_dip.stl",
+      "upstream_path": "assets/leap_hand/thumb_dip.stl",
+      "git_blob_sha1": "9abae54668d48576e589b635387a54758c1eb49b"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_issac/palm_lower.stl",
+      "upstream_path": "assets/leap_hand/palm_lower.stl",
+      "git_blob_sha1": "1f92c6d87d9bbfd0c88411d85c518793b7459bed"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_issac/pip.stl",
+      "upstream_path": "assets/leap_hand/pip.stl",
+      "git_blob_sha1": "dcfecd6b9b33c15e2e5f3c98ac6791523440dcd1"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_issac/dip.stl",
+      "upstream_path": "assets/leap_hand/dip.stl",
+      "git_blob_sha1": "e2944a9d8b3a343ed0b660866c85c7a7bb0e06dd"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leaphand_issac/thumb_pip.stl",
+      "upstream_path": "assets/leap_hand/thumb_pip.stl",
+      "git_blob_sha1": "fee67668f9e2c139973a95336b209854e04b0ead"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leap_hand/mesh/mcp_joint.stl",
+      "upstream_path": "assets/leap_hand/mcp_joint.stl",
+      "git_blob_sha1": "c5ff5f553230e9c667775a61f6018cdb68d7871b"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leap_hand/mesh/thumb_dip.stl",
+      "upstream_path": "assets/leap_hand/thumb_dip.stl",
+      "git_blob_sha1": "9abae54668d48576e589b635387a54758c1eb49b"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leap_hand/mesh/palm_lower.stl",
+      "upstream_path": "assets/leap_hand/palm_lower.stl",
+      "git_blob_sha1": "1f92c6d87d9bbfd0c88411d85c518793b7459bed"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leap_hand/mesh/pip.stl",
+      "upstream_path": "assets/leap_hand/pip.stl",
+      "git_blob_sha1": "dcfecd6b9b33c15e2e5f3c98ac6791523440dcd1"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leap_hand/mesh/dip.stl",
+      "upstream_path": "assets/leap_hand/dip.stl",
+      "git_blob_sha1": "e2944a9d8b3a343ed0b660866c85c7a7bb0e06dd"
+    },
+    {
+      "local_path": "high_level/models/migrate_from_drake/leap_hand_description/urdf/leap_hand/mesh/thumb_pip.stl",
+      "upstream_path": "assets/leap_hand/thumb_pip.stl",
+      "git_blob_sha1": "fee67668f9e2c139973a95336b209854e04b0ead"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/meshes/mcp_joint.stl",
+      "upstream_path": "assets/leap_hand/mcp_joint.stl",
+      "git_blob_sha1": "c5ff5f553230e9c667775a61f6018cdb68d7871b"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/meshes/thumb_dip.stl",
+      "upstream_path": "assets/leap_hand/thumb_dip.stl",
+      "git_blob_sha1": "9abae54668d48576e589b635387a54758c1eb49b"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/meshes/palm_lower.stl",
+      "upstream_path": "assets/leap_hand/palm_lower.stl",
+      "git_blob_sha1": "1f92c6d87d9bbfd0c88411d85c518793b7459bed"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/meshes/pip.stl",
+      "upstream_path": "assets/leap_hand/pip.stl",
+      "git_blob_sha1": "dcfecd6b9b33c15e2e5f3c98ac6791523440dcd1"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/meshes/dip.stl",
+      "upstream_path": "assets/leap_hand/dip.stl",
+      "git_blob_sha1": "e2944a9d8b3a343ed0b660866c85c7a7bb0e06dd"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/meshes/thumb_pip.stl",
+      "upstream_path": "assets/leap_hand/thumb_pip.stl",
+      "git_blob_sha1": "fee67668f9e2c139973a95336b209854e04b0ead"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/urdf/leaphand_xml/mcp_joint.stl",
+      "upstream_path": "assets/leap_hand/mcp_joint.stl",
+      "git_blob_sha1": "c5ff5f553230e9c667775a61f6018cdb68d7871b"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/urdf/leaphand_xml/thumb_dip.stl",
+      "upstream_path": "assets/leap_hand/thumb_dip.stl",
+      "git_blob_sha1": "9abae54668d48576e589b635387a54758c1eb49b"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/urdf/leaphand_xml/palm_lower.stl",
+      "upstream_path": "assets/leap_hand/palm_lower.stl",
+      "git_blob_sha1": "1f92c6d87d9bbfd0c88411d85c518793b7459bed"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/urdf/leaphand_xml/pip.stl",
+      "upstream_path": "assets/leap_hand/pip.stl",
+      "git_blob_sha1": "dcfecd6b9b33c15e2e5f3c98ac6791523440dcd1"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/urdf/leaphand_xml/dip.stl",
+      "upstream_path": "assets/leap_hand/dip.stl",
+      "git_blob_sha1": "e2944a9d8b3a343ed0b660866c85c7a7bb0e06dd"
+    },
+    {
+      "local_path": "low_level/ros2_ws/src/inhand_lowlevel/dynamixel_sdk/dynamixel_hardware_examples/leap_hand_custom_description/urdf/leaphand_xml/thumb_pip.stl",
+      "upstream_path": "assets/leap_hand/thumb_pip.stl",
+      "git_blob_sha1": "fee67668f9e2c139973a95336b209854e04b0ead"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "filename": "inhand-runtime-ubuntu20.04-py38-x86_64-r2.tar.gz",
+  "sha256": "20ab98cda39546572ec8651117fee5665f778f29d6f4496ed4c337697b29c72a",
+  "url": "https://github.com/Director-of-G/in_hand_manipulation_2/releases/download/runtime-r2/inhand-runtime-ubuntu20.04-py38-x86_64-r2.tar.gz",
+  "platform": "Ubuntu 20.04 / x86_64 / CPython 3.8",
+  "versions": {
+    "numpy": "1.23.4",
+    "scipy": "1.10.1",
+    "pinocchio": "3.3.0",
+    "crocoddyl": "2.1.0",
+    "mujoco": "3.2.3"
+  },
+  "drake_commit": "da969f5c8f97e661c6ca9450d0cff0b52a240619",
+  "qsim_binary_repository_commit": "6658eeb04a410e1cc94ead834418415c5aaafe00",
+  "qsim_upstream_source_commit": null,
+  "mosek_delivery": "Vendor-direct first-use download; see scripts/mosek.json"
+}

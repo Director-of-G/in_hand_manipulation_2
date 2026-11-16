@@ -1,0 +1,6 @@
+# Preserve upstream license notices byte-for-byte, including original whitespace.
+third_party/licenses/** -whitespace linguist-vendored
+third_party/system-libraries/** -whitespace linguist-vendored
+third_party/common-licenses/** -whitespace linguist-vendored
+third_party/*-inventory.json linguist-generated
+third_party/*-provenance.json linguist-generated

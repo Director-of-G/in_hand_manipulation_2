@@ -1,0 +1,13 @@
+version: "3.7"
+services:
+  inhand:
+    image: ${INHAND_IMAGE:-ghcr.io/director-of-g/inhand:v0.1.0}
+    init: true
+    ports:
+      - "127.0.0.1:${MESHCAT_HOST_PORT:-7000}:7000"
+    volumes:
+      - ../results:/workspace/inhand/results
+      - mosek:/opt/inhand/mosek
+    stop_grace_period: 15s
+volumes:
+  mosek:
