@@ -242,6 +242,8 @@ strong{font-weight:600;color:var(--ink)}
 @media(max-width:440px){
   .hero-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:min(310px,100%);margin-inline:auto}
   .hero-links .pill{justify-content:center}
+  .hero-links .pill:disabled{padding-inline:8px}
+  .hero-links .paper-status{display:block;font-size:.8em}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pill{transition:none}.pill:hover{transform:none}}
 
